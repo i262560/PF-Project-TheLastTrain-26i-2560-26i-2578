@@ -1,0 +1,67 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+Choose starting floor (1-5): Choose starting room (1-4): 
+THE LAST TRAIN 
+Floor: 3
+Room: 2
+Energy: 100
+Time: 50
+Score: 0
+Inventory: Empty
+Emergency trips left: 0
+
+Room Details 
+Floor: 3
+Room: 2
+Entities in this room: 4 * 
+Commands: M I C U K S L B O Q
+> You found clue digit 4!
+
+THE LAST TRAIN 
+Floor: 3
+Room: 2
+Energy: 99
+Time: 49
+Score: 10
+Inventory: Empty
+Emergency trips left: 0
+
+Room Details 
+Floor: 3
+Room: 2
+Entities in this room: 4 * 
+Commands: M I C U K S L B O Q
+> Item symbol to collect: You picked up the Fuse.
+
+THE LAST TRAIN 
+Floor: 3
+Room: 2
+Energy: 98
+Time: 48
+Score: 10
+Inventory: * 
+Emergency trips left: 0
+
+Room Details 
+Floor: 3
+Room: 2
+Entities in this room: 4 
+Commands: M I C U K S L B O Q
+> Game saved.
+
+THE LAST TRAIN 
+Floor: 3
+Room: 2
+Energy: 98
+Time: 48
+Score: 10
+Inventory: * 
+Emergency trips left: 0
+
+Room Details 
+Floor: 3
+Room: 2
+Entities in this room: 4 
+Commands: M I C U K S L B O Q
+> 

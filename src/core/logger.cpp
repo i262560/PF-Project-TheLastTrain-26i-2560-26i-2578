@@ -120,8 +120,11 @@ if (inventoryCount < 0 || inventoryCount > MAX_INVENTORY_CAPACITY) {
       file << "THE LAST TRAIN - GAME SUMMARY\n";
   if (victory) {
     file << "Result: VICTORY"<<endl;
-  } else {
+  } else if (remainingEnergy <=0 || remainingTime <=0){
     file << "Result: DEFEAT"<<endl;
+  }
+  else {
+      file << "Result: INCOMPLETE (player quit)"<<endl;
   }
  file << "Final Score: " << score <<endl;
  file << "Remaining Energy: " << remainingEnergy <<endl;
@@ -191,14 +194,14 @@ if (objectives[OBJ_PASSENGER_RESCUED]) {
     file << "No"<<endl;
 }  
                   
- file << "Cat sescued: ";
+ file << "Cat secured: ";
 if (objectives[OBJ_CAT_SECURED]) {
     file << "Yes"<<endl;
 } else {
     file << "No"<<endl;
 }    
                   
- file << "Train prepared and loaded: ";
+ file << "Train prepared and boarded: ";
 if (objectives[OBJ_TRAIN_PREPARED]) {
     file << "Yes"<<endl;
 } else {

@@ -1,0 +1,17 @@
+THE LAST TRAIN - GAME SUMMARY
+Result: INCOMPLETE (player quit)
+Final Score: 10
+Remaining Energy: 98
+Remaining Time: 48
+Objectives:
+Master Key Collected: No
+Clue Digit 4 found: Yes
+Clue Digit 2 found: No
+Clue Digit 7 found:No
+Cabinet Unlocked: No
+Train Key Acquired: No
+Fuse Installed: No
+Lift Pass Collected: No
+Passenger rescued: No
+Cat secured: No
+Train prepared and boarded: No
