@@ -9,8 +9,7 @@ bool isDirectlyConnected(int fromF, int fromR, int toF, int toR,
                          char& outConnType);
 
 bool canTraverse(int targetFloor, int targetRoom, char connType,
-                 const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount,
-                 int emergencyTripsLeft, bool lift2Operational);
+                 const char inventory[MAX_INVENTORY_CAPACITY], int inventoryCount);
 
 void applyResourceDelta(int& energy, int& time, int deltaEnergy, int deltaTime);
 void applyScoreDelta(int& score, int deltaScore);

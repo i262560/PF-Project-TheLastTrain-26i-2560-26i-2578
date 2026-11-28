@@ -194,8 +194,7 @@ bool handleMoveCommand(int targetFloor, int targetRoom,
                                 targetFloor, targetRoom,
                                 horizontalConn, connType)) {
             if (!canTraverse(targetFloor, targetRoom, connType,
-                             inventory, inventoryCount,
-                             emergencyTripsLeft, lift2Operational)) {
+                             inventory, inventoryCount)) {
                 return false;
             }
 
